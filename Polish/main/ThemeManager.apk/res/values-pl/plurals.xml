@@ -175,10 +175,20 @@
         <item quantity="few">Wybierz maks. %d obrazy</item>
         <item quantity="one">Wybierz maks. %d obraz</item>
     </plurals>
+    <plurals name="rear_ai_companion_build_limit_message">
+        <item quantity="other">Za każdym razem możesz wygenerować maks. %1$d postaci.</item>
+        <item quantity="few">Za każdym razem możesz wygenerować maks. %1$d postacie.</item>
+        <item quantity="one">Za każdym razem możesz wygenerować maks. %1$d postać.</item>
+    </plurals>
     <plurals name="rear_ai_companion_generate_too_frequent_toast">
         <item quantity="other">Zbyt wiele prób. Spróbuj ponownie za %1$d minut.</item>
         <item quantity="few">Zbyt wiele prób. Spróbuj ponownie za %1$d minuty.</item>
         <item quantity="one">Zbyt wiele prób. Spróbuj ponownie za minutę.</item>
+    </plurals>
+    <plurals name="rear_ai_companion_monthly_free_quota">
+        <item quantity="other">W tym miesiącu możesz za darmo wykonać %1$d wygenerowań</item>
+        <item quantity="few">W tym miesiącu możesz za darmo wykonać %1$d wygenerowania</item>
+        <item quantity="one">W tym miesiącu możesz za darmo wykonać %1$d wygenerowanie</item>
     </plurals>
     <plurals name="rear_screen_ai_app_added_count">
         <item quantity="other">%d aplikacji</item>
@@ -201,6 +211,11 @@
     <plurals name="rear_screen_free_count">
         <item quantity="other">Wciąż możesz wygenerować %d razy</item>
         <item quantity="one">Wciąż możesz wygenerować %d raz</item>
+    </plurals>
+    <plurals name="rear_screen_free_usage_remaining_first_sale">
+        <item quantity="other">Do %2$d.%1$d wciąż możesz za darmo dokonać %3$d wygenerowań</item>
+        <item quantity="few">Do %2$d.%1$d wciąż możesz za darmo dokonać %3$d wygenerowania</item>
+        <item quantity="one">Do %2$d.%1$d wciąż możesz za darmo dokonać %3$d wygenerowanie</item>
     </plurals>
     <plurals name="rear_screen_generate_cost_super_ai_credits">
         <item quantity="other">Będzie to kosztować %d punktów Xiaomi Hyper XiaoAi.</item>

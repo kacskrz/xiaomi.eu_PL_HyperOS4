@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="account_market_name">%2$s (%1$s)</string>
+    <string name="connecting_remote_content">Upewnij się, że urządzenia są zalogowane na to samo konto Xiaomi i są połączone z siecią</string>
+    <string name="connecting_remote_failed">Nie udało się połączyć z komputerem</string>
+    <string name="connecting_remote_permission">Włącz Zdalną kontrolę w ustawieniach Łączności Xiaomi</string>
+    <string name="connecting_remote_title">Chwileczkę…</string>
+    <string name="connecting_remote_xiaomi_pc_permission">Włącz Zdalną kontrolę w Xiaomi PC Manager</string>
     <string name="cross_device_microphone_permission_dialog_title">Zezwolić %1$s na korzystanie z mikrofonu tego urządzenia?</string>
     <string name="cross_share_help_link">Wyświetl wspierane urządzenia</string>
     <string name="cross_share_help_tip1_phone">Upewnij się, że Twój inny telefon Xiaomi jest w pobliżu i jest zalogowany na to samo konto Xiaomi co to urządzenie. Włącz Bluetooth, Wi-Fi i Interakcję urządzeń Xiaomi (Łączność) w Ustawieniach.</string>
@@ -76,7 +81,17 @@
     <string name="nfc_wifi_and_bluetooth_china">Włącz Wi-Fi i Bluetooth</string>
     <string name="not_find_car_to_mirror">"Nie udało się znaleźć pojazdu, do którego można przesłać aplikacje"</string>
     <string name="notify_connected_message_pad">Kontynuuj to, co robiłeś na komputerze lub użyj tego urządzenia jako rozszerzony ekran</string>
+    <string name="pc_exit_append_collapse">Ukryj przyciski</string>
+    <string name="pc_exit_append_expand">Pokaż przyciski</string>
     <string name="phone_connect_with_car_toast">Telefon jest połączony z pojazdem</string>
+    <string name="remote_pc_disconnect_content">Upewnij się, że Twój komputer i sieć działają poprawnie, i spróbuj ponownie</string>
+    <string name="remote_pc_disconnect_reconnect">Połącz ponownie</string>
+    <string name="remote_pc_disconnect_title">Zdalna kontrola jest wyłączona</string>
+    <string name="remote_pc_not_support_tips">Zdalna kontrola jest wspierana tylko na wewnętrznym ekranie</string>
+    <string name="remote_pc_shortcut_cmd_space">⌘ + Spacja</string>
+    <string name="remote_pc_shortcut_title">Skróty</string>
+    <string name="remote_pc_swipe_again_to_exit">Przesuń ponownie, aby wyjść z trybu zdalnej kontroli</string>
+    <string name="remote_pc_title">Łączność Xiaomi</string>
     <string name="scanner_uninstalled_text">"Wygląda na to, że na tym urządzeniu nie jest zainstalowana aplikacja Skaner. Zainstaluj ją najpierw."</string>
     <string name="scanner_uninstalled_title">Zainstaluj Skaner</string>
     <string name="screen_permission_pad_tips_denied_os2_global">W Ustawieniach %s przejdź do Interakcji urządzeń Xiaomi > Interakcja urządzeń Xiaomi i uprawnienia i przyznaj uprawnienia ekranu, aby użyć tej funkcji.</string>

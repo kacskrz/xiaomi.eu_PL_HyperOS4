@@ -190,7 +190,6 @@
     <string name="permgroupdesc_sensors">Zezwolić %1$s na dostęp do czujników ciała?</string>
     <string name="permgroupdesc_sms">Zezwolić %1$s na odczyt/wysyłanie SMS-ów?</string>
     <string name="permgroupdesc_storage">Zezwolić %1$s na dostęp do zdjęć i plików na urządzeniu?</string>
-    <string name="permission_group_title_settings_related">Ustawienia</string>
     <string name="permission_warning_template">Zezwolić aplikacji %1$s na %2$s?</string>
     <string name="permission_warning_template_ask">Zezwolić aplikacji %1$s poniższych uprawnień?</string>
     <string name="select_allow_access_content">Wybierz, do czego ma być udzielony dostęp</string>

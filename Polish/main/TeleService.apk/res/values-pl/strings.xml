@@ -5,7 +5,6 @@
     <string name="ai_call_summary_notification_channel">Podsumowanie połączeń SI</string>
     <string name="always_enable_mms_summary">Zawsze odbieraj MMS, również wtedy, gdy dane mobilne są wyłączone</string>
     <string name="auto_redial_pref_title">Ponowne wybieranie</string>
-    <string name="call_antispam_setting">Ustawienia listy blokowanych połączeń</string>
     <string name="call_record_auto_whitelist_no_item">Dodaj numery do listy</string>
     <string name="call_recording_disclaimer_msg">"Przepisy jurysdykcji, w której znajdujesz się Ty bądź inni uczestnicy rozmowy, mogą wymagać zgody wszystkich stron na jej nagrywanie. Xiaomi nie będzie odpowiedzialne za nielegalne wykorzystanie tej funkcji. Nagrania połączeń są przechowywane tylko na Twoim urządzeniu; Xiaomi nie może uzyskać do nich dostępu."</string>
     <string name="call_waiting_tone_continuously">Odtwórz ciągły dźwięk</string>
@@ -24,8 +23,6 @@
     <string name="dual_4g_switch_summary">Zezwól na łączność LTE na obu kartach SIM</string>
     <string name="dual_4g_switch_title">Podwójne LTE</string>
     <string name="enable_2g_dialog_warn_message">"Jeśli wyłączysz sieć 2G i znajdziesz się tam, gdzie 2G jest jedyną dostępną siecią, nie będzie można wykonać żadnego połączenia (nawet alarmowego). Wyłączyć mimo to?"</string>
-    <string name="enable_2g_protection_summary">Unika sieci 2G, które są mniej bezpieczne. Może to ograniczyć łączność w niektórych miejscach. Połączenia alarmowe są zawsze dozwolone, niezależnie od typu sieci.</string>
-    <string name="enable_2g_protection_title">Ochrona przed siecią 2G</string>
     <string name="enable_dual_4g_prompt_when_turn_on_volte">VoLTE wymaga łączności LTE dla dwóch slotów SIM. Przełączyć na podwójne LTE?</string>
     <string name="enable_proximity_title">Wygaś przy twarzy</string>
     <string name="enter_esim_service_support_summary">Wyświetl listę wspieranych operatorów</string>

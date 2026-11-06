@@ -47,8 +47,6 @@ do Listy blokowanych"</string>
     <string name="file_create_time">Utworzono:</string>
     <string name="file_expired">Ten plik wygasł</string>
     <string name="file_name_too_long">Nie udało się wysłać. Nazwa pliku jest za długa.</string>
-    <string name="fmt_date_long_year_month_day">d MMMM yyyy</string>
-    <string name="fmt_date_short_year_month_day">d MMM yyyy</string>
     <string name="found_wild_messages_guide_cloud_desc">Aby zsynchronizować wiadomości z Chmurą Xiaomi, zaloguj się na swoje konto Xiaomi i włącz synchronizację SMS.</string>
     <string name="found_wild_messages_guide_settings_desc">Włącz synchronizację wiadomości z Chmurą w ustawieniach SMS.</string>
     <string name="from_pkg_name">"Z aplikacji: "</string>

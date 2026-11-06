@@ -12,9 +12,6 @@
     <string name="desk_calendar">Specjalny kalendarz na biurko</string>
     <string name="desk_calendar_view">Kalendarz na biurko</string>
     <string name="desk_image_cannot_slip_hint">Na razie to wszystko</string>
-    <string name="fmt_calendar_date_picker_header_date">d.MM.yyyy</string>
-    <string name="fmt_date_long_year_month_day">d MMMM yyyy</string>
-    <string name="fmt_date_short_year_month_day">d MMM yyyy</string>
     <string name="focus_notification_open_setting_message">Włącz Skupienie powiadomień dla Kalendarza, aby móc korzystać z przypomnień o odliczaniu.</string>
     <string name="focus_notification_open_setting_title">Włączyć Skupienie powiadomień?</string>
     <string name="icon_remove_description_content">Kalendarz jest aplikacją systemową. Zezwala na tworzenie i zarządzanie wydarzeniami. Po usunięciu Kalendarza z Ekranu głównego nadal będzie możliwe korzystanie z niego poprzez widżet na Ekranie głównym i Asystenta HyperOS.</string>
@@ -28,7 +25,6 @@
     <string name="month_august_short">sie</string>
     <string name="month_august_shortest">S</string>
     <string name="month_calendar_view">Widok miesiąca</string>
-    <string name="month_day_title_date_format">d.MM</string>
     <string name="month_december_short">gru</string>
     <string name="month_december_shortest">G</string>
     <string name="month_february_short">lut</string>
@@ -65,7 +61,6 @@
     <string name="month_september_short">wrz</string>
     <string name="month_september_shortest">W</string>
     <string name="monthly_on_day_count">Co miesiąc (%1$s miesiąca)</string>
-    <string name="no_title">Bez tytułu</string>
     <string name="preferences_alarms_category_title">Przypomnienia - alarmy</string>
     <string name="repeat_alarm_close_title">To wydarzenie się powtarza. Wyłączyć przypomnienie alarmem?</string>
     <string name="repeat_alarm_open_title">To wydarzenie się powtarza. Ustawić przypomnienie alarmem?</string>

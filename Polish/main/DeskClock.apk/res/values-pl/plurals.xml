@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+     <plurals name="alarms_count">
+        <item quantity="other">%s zmian</item>
+        <item quantity="one">%s zmiana</item>
+        <item quantity="few">%s zmiany</item>
+        <item quantity="many">%s zmian</item>
+     </plurals>
     <plurals name="miuix_appcompat_items_selected">
         <item quantity="other">Wybrano %d elementów</item>
         <item quantity="one">Wybrano %d element</item>
@@ -10,6 +16,12 @@
         <item quantity="one">Wybrano %1$d element</item>
         <item quantity="few">Wybrano %1$d elementy</item>
     </plurals>
+     <plurals name="shift_alarm_duration">
+        <item quantity="other">%s dnia</item>
+        <item quantity="one">%s dzień</item>
+        <item quantity="few">%s dni</item>
+        <item quantity="many">%s dni</item>
+     </plurals>
     <plurals name="snooze_duration_changed_info">
         <item quantity="other">Zmieniono czas trwania drzemki na %d minut</item>
         <item quantity="one">Zmieniono czas trwania drzemki na %d minutę</item>

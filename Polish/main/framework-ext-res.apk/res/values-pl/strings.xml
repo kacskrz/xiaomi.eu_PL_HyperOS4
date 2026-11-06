@@ -132,7 +132,6 @@
     <string name="projection_disable_camera_toast">Ta aplikacja nie pozwala na korzystanie z aparatu innego połączonego urządzenia podczas projekcji. Przełącz się na swój telefon.</string>
     <string name="rescueparty_package_tips">Wykryto uszkodzenie usługi systemowej {0}</string>
     <string name="resolver_offical_recommend">Oficjalna</string>
-    <string name="sc_size_compat_control_unsupported_toast">Działa tylko w niektórych aplikacjach w trybie pionowym</string>
     <string name="screen_on_proximity_sensor_hint">Aby wyłączyć tę funkcję, naciśnij jednocześnie przyciski Wstecz oraz Głośność+.</string>
     <string name="screen_on_proximity_sensor_hint_has_navigation_bar">Aby wyłączyć tę funkcję, naciśnij przycisk Głośność+.</string>
     <string name="screen_on_proximity_sensor_summary_text">"Jak usunąć tę informację?
@@ -187,7 +186,6 @@ z przedniego aparatu"</string>
     <string name="wallpaper_group_glassy_light_title">Warstwy ze szkła</string>
     <string name="wallpaper_group_light_cycles_title">Neonowe okręgi</string>
     <string name="wallpaper_group_macaron_title">Galaretki</string>
-    <string name="wallpaper_group_molten_glass_title">Stopione szkło</string>
     <string name="wallpaper_group_sgn_mountain_title">Góra Siguniang</string>
     <string name="wallpaper_group_shadow_geometry_title">Geometria cieni</string>
     <string name="wallpaper_group_system_wallpaper_title">Tapety systemowe</string>

@@ -86,6 +86,9 @@
     <string name="circulate_network_connect_failed_pad_pc_not_supported">To urządzenie nie jest wspierane. Sprawdź, czy model urządzenia lub wersja systemu spełniają wymagania. Możesz również wyświetlić pomoc.</string>
     <string name="circulate_network_share_launcher_pad_tips">Upewnij się, że włączono tę funkcję w Ustawieniach > Łączność na Twoim tablecie Xiaomi.</string>
     <string name="circulate_network_share_launcher_phone_tips">Upewnij się, że włączono tę funkcję w Ustawieniach > Łączność na Twoim telefonie Xiaomi.</string>
+    <string name="circulate_pc_card_more_settings">Więcej opcji</string>
+    <string name="circulate_pc_card_remote_control">Zdalna kontrola</string>
+    <string name="circulate_pc_card_remote_controlling">Kontrolowanie zdalnie…</string>
     <string name="circulate_public_device_title_format">%2$s (%1$s)</string>
     <string name="circulate_ringfind_button_hint_stop">Zatrzymaj dźwięk</string>
     <string name="circulate_speaker_control_view">Z %1$s</string>
@@ -314,7 +317,13 @@ Przeczytaj i zaakceptuj &lt;a href=%1$s>Umowy użytkownika&lt;/a> i &lt;a href=%
 * Aby użyć wszystkich funkcji łączności, przyznaj niezbędne uprawnienia."</string>
     <string name="wifi_disabled_dialog_message">Włącz Wi-Fi na urządzeniu, aby korzystać z funkcji Współdzielonego aparatu.</string>
     <string name="wifi_disabled_dialog_message_gl">Włącz Wi-Fi, aby użyć współdzielonego aparatu.</string>
+    <string name="window_card_pin_device_offline_subtitle_general_pc">Upewnij się, że na Twoim komputerze jest włączona Zdalna kontrola poprzez Łączność Xiaomi</string>
+    <string name="window_card_pin_device_offline_subtitle_pc_from_pad">Upewnij się, że oba urządzenia są obok siebie, są zalogowane na to samo konto Xiaomi i mają włączone Bluetooth</string>
     <string name="window_card_pin_device_offline_subtitle_phone">Upewnij się, że oba urządzenia znajdują się obok siebie, są zalogowane na to samo konto Xiaomi i mają włączone Bluetooth</string>
+    <string name="window_card_pin_device_offline_subtitle_remote_pc">"%1$d. Upewnij się, że oba urządzenia są obok siebie, są zalogowane na to samo konto Xiaomi i mają włączone Bluetooth
+%2$d. Alternatywnie upewnij się, że na Twoim komputerze jest włączona Zdalna kontrola poprzez Xiaomi PC Manager."</string>
+    <string name="window_card_pin_device_offline_subtitle_remote_pc_from_pad">"%1$d. Upewnij się, że oba urządzenia są obok siebie, są zalogowane na to samo konto Xiaomi i mają włączone Bluetooth
+%2$d. Alternatywnie upewnij się, że na Twoim komputerze jest włączona Zdalna kontrola poprzez Xiaomi PC Manager."</string>
     <string name="window_card_pin_device_offline_subtitle_sound">Upewnij się, że oba urządzenia są połączone z tą samą siecią LAN</string>
     <string name="window_card_pin_device_offline_subtitle_tv">Upewnij się, że oba urządzenia są połączone z tą samą siecią LAN</string>
 </resources>

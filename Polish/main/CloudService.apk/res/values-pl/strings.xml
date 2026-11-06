@@ -22,8 +22,6 @@
     <string name="find_device_status_summary_without_offline_find">Włącz, aby zlokalizować i śledzić swoje urządzenie lub wyczyścić jego dane</string>
     <string name="find_permission_phone_title">Dostęp do informacji o urządzeniu</string>
     <string name="find_permission_sms_title">Wysyłanie SMS-ów</string>
-    <string name="fmt_date_long_year_month_day">d MMMM yyyy</string>
-    <string name="fmt_date_short_year_month_day">d MMM yyyy</string>
     <string name="gallery_service_termination_announcement">Uwaga: Elementy z Galerii nie mogą już być synchronizowane z Chmurą Xiaomi</string>
     <string name="jump_market_dialog_btn_cancel">Anuluj</string>
     <string name="jump_market_dialog_btn_open">Otwórz</string>
