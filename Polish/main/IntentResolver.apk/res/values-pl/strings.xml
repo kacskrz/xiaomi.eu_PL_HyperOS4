@@ -3,6 +3,9 @@
     <string name="chooser_all_apps">Pokaż wszystkie</string>
     <string name="fmt_date_long_year_month_day">d MMMM yyyy</string>
     <string name="fmt_date_short_year_month_day">d MMM yyyy</string>
+    <string name="tap_to_share_notification_close_button_description">Zamknij</string>
+    <string name="tap_to_share_notification_message">Zbliż do siebie górne części obu telefonów, aż się one zaświecą. &lt;a href=>Jak to działa?&lt;/a></string>
+    <string name="tap_to_share_notification_title">Dotknij, aby błyskawicznie udostępnić</string>
     <string name="send_photographic_competition_tip_cancel">Anuluj</string>
     <string name="send_photographic_competition_tip_confirm">Prześlij</string>
     <string name="send_photographic_competition_tip_content">Przesłanie tego zdjęcia wymaga metadanych obrazu, w tym modelu urządzenia i parametrów aparatu. Przesłać te dane?</string>

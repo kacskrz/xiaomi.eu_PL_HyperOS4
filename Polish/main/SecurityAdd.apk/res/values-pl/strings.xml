@@ -21,7 +21,6 @@
     <string name="gb_advance_settings_screen_hdr_gear2">Średnie</string>
     <string name="gb_advance_settings_screen_hdr_gear3">Duże</string>
     <string name="gb_advance_settings_screen_hdr_gear4">Ekstremalne</string>
-    <string name="gb_advance_settings_vibration_4d_summary2">Wibruj podczas zabójstw w grze</string>
     <string name="gb_gpu_rader_maxfps">Najwyższy klatkaż</string>
     <string name="gb_gpu_resolution_default">Domyślna</string>
     <string name="gb_gputuner_lod_deviation">Mip-mapy poziomów szczegółowości (LOD bias)</string>

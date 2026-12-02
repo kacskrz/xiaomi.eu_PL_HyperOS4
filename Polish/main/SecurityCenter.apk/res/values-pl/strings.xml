@@ -542,11 +542,6 @@ Wszystkie dane na urządzeniu mogą zostać wymazane, a hasło ekranu blokady - 
     <string name="function_oncall_not_close_network">Nie odbieraj połączeń</string>
     <string name="game_center_network_setting_tip">Zezwól Panelowi sterowania na łączenie się z Internetem w Ustawieniach</string>
     <string name="game_center_network_setting_tip_pad">Zezwól Panelowi sterowania na łączenie się z Internetem w Ustawieniach</string>
-    <string name="game_island_channel_name">Powiadomienia z gry</string>
-    <string name="game_island_click_enter_game">Dotknij, aby otworzyć grę</string>
-    <string name="game_island_enter_game">Otwórz</string>
-    <string name="game_island_revived">Odrodzono</string>
-    <string name="game_island_reviving">Odradzanie</string>
     <string name="game_perf_config_display_desc_enabled">Zmień rozdzielczość i klatkaż</string>
     <string name="game_perf_config_motion_desc">Zmień czułość dotyku w grach</string>
     <string name="game_perf_config_network_desc">Zmniejsz opóźnienie i zakłócenia sieci</string>
@@ -611,7 +606,6 @@ Gdy włączony jest Inteligentny klatkaż, narzędzia wykrywające klatkaż (w g
     <string name="gb_advance_settings_screen_hdr_gear2">Średnie</string>
     <string name="gb_advance_settings_screen_hdr_gear3">Duże</string>
     <string name="gb_advance_settings_screen_super_picture_quality">Lepsza jakość obrazu</string>
-    <string name="gb_advance_settings_vibration_4d_summary2">Wibruj podczas zabójstw w grze</string>
     <string name="gb_all_hight_display_sub_title">120 Hz w każdym przypadku</string>
     <string name="gb_balance_disbale_wild_mode_pad_desc"><Data>"Nie można przełączyć się na Tryb zbalansowany w Game Turbo, gdy włączony jest systemowy Tryb Ultra. Możesz zmienić ustawienia baterii w Panelu sterowania. &lt;br>&lt;a href=\"#\">Otwórz Panel sterowania&lt;/a>"</Data></string>
     <string name="gb_balance_disbale_wild_mode_phone_desc"><Data>"Nie można przełączyć się na Tryb zbalansowany w Game Turbo, gdy włączony jest systemowy Tryb Ultra. Możesz zmienić ustawienia baterii w Panelu sterowania. &lt;br>&lt;a href=\"#\">Otwórz Panel sterowania&lt;/a>"</Data></string>

@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="settings_search_connect_car">
+        <item>Łącz aplikacje</item>
+        <item>Interakcja urządzeń Xiaomi/Łącz aplikacje</item>
+        <item>Funkcje auta</item>
+    </string-array>
     <string-array name="settings_search_connection_home">
         <item>Interakcja urządzeń Xiaomi</item>
         <item>Interakcja urządzeń Xiaomi/Interakcja urządzeń Xiaomi</item>
@@ -84,6 +89,11 @@
         <item>Powiadomienia z wielu urządzeń</item>
         <item>Interakcja urządzeń Xiaomi/Powiadomienia</item>
         <item>Powiadomienia z wielu urządzeń</item>
+    </string-array>
+    <string-array name="settings_search_unlock_device">
+        <item>Odblokowywanie między urządzeniami</item>
+        <item>Interakcja urządzeń Xiaomi/Odblokowywanie między urządzeniami</item>
+        <item>Odblokowywanie między urządzeniami</item>
     </string-array>
     <string-array name="settings_search_upay">
         <item>Współdzielone płatności</item>

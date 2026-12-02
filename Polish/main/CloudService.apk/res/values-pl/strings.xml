@@ -51,8 +51,13 @@ Upewnij się, że dodałeś odpowiednie konto Xiaomi w ustawieniach."</string>
     <string name="miuix_appcompat_accessibility_start_edit_action_mode">Wejdź w tryb edycji</string>
     <string name="miuix_sbl_tracking_progress_labe_up_nodata">"Na razie to wszystko"</string>
     <string name="miuix_sbl_tracking_progress_labe_up_none">"Na razie to wszystko"</string>
+    <string name="other_device_link">Zmień urządzenie weryfikacyjne</string>
     <string name="other_lockscreen_title">Wprowadź blokadę ekranu %s</string>
     <string name="other_lockscreen_update_password_error_hint">Zmieniano blokadę ekranu? Wprowadź starą blokadę w celu weryfikacji.</string>
+    <string name="other_lockscreen_verify_sub_title">Wprowadź hasło blokady ekranu dla tego urządzenia</string>
+    <string name="other_lockscreen_verify_sub_title_pattern">Narysuj wzór blokady ekranu dla tego urządzenia</string>
+    <string name="other_lockscreen_verify_title">Zweryfikuj hasło blokady ekranu %s</string>
+    <string name="other_lockscreen_verify_title_pattern">Zweryfikuj wzór blokady ekranu %s</string>
     <string name="passkeeper_install_keybag_forget_tip">Jeśli zapomnisz kodu dostępu, nie będzie można przesłać haseł</string>
     <string name="passkeeper_install_keybag_subtitle">Kod dostępu to kod ustawiony podczas synchronizacji haseł z chmurą.</string>
     <string name="passkeeper_sync_off_confirm_content">Jeśli wyłączysz tę funkcję, nie będzie można synchronizować nowych haseł z chmurą.</string>
@@ -76,6 +81,7 @@ Upewnij się, że dodałeś odpowiednie konto Xiaomi w ustawieniach."</string>
     <string name="progress_notification_name">Pobieranie wtyczki</string>
     <string name="recommend_service_cloudservice_description">Synchronizuj dane aplikacji systemowych i wykonuj kopię ustawień, pulpitu i innych rzeczy</string>
     <string name="recommend_service_sharelocation_description">Lokalizuj urządzenia, blokuj je i wymaż z nich dane</string>
+    <string name="resend_code_link">Wyślij ponownie</string>
     <string name="soundrecorder_sync_only_in_wifi_china">Synchronizuj tylko przez Wi-Fi</string>
     <string name="soundrecorder_sync_only_in_wifi_summary_china">Synchronizuj nagrania tylko w sieci Wi-Fi</string>
     <string name="sub_sync_item_sms_summary">Synchronizuj wiadomości zawierające obrazy i dźwięki tylko przy połączeniu z Wi-Fi</string>
@@ -84,9 +90,13 @@ Upewnij się, że dodałeś odpowiednie konto Xiaomi w ustawieniach."</string>
     <string name="sync_normal_summary">Zobacz szczególy poniżej</string>
     <string name="sync_normal_title">Nie udało się zsynchronizować niektórych elementów</string>
     <string name="trying_to_connect_to_network">Łączenie z siecią…</string>
+    <string name="use_other_verify_method">Więcej metod weryfikacji</string>
     <string name="verify_code_device_list_title">Na te urządzenia wysłano kod</string>
+    <string name="verify_code_no_receivable_device">Nie ma dostępnego urządzenia, aby otrzymać kod. Użyj innej metody weryfikacji.</string>
     <string name="verify_code_warning_subTitle_2fa">Kod weryfikacyjny %d został wysłany na inne zaufane urządzenie z Xiaomi HyperOS 2 lub nowszym. Wprowadź kod, aby kontynuować.</string>
     <string name="verify_dialog_open_lockscreen">Na innym urządzeniu włączono Zaawansowaną ochronę danych. Ustaw blokadę ekranu na tym urządzeniu, aby uzyskać dostęp do danych przechowywanych w Chmurze Xiaomi.</string>
+    <string name="verify_dialog_point_device_code">Otrzymano kod weryfikacyjny na innym urządzeniu</string>
+    <string name="verify_dialog_point_device_lock_password">Hasło blokady ekranu innego urządzenia</string>
     <string name="verify_notification_title">Włączono szyfrowanie end-to-end na innym urządzeniu</string>
     <string name="verify_notification_title_find_device_push">Inne urządzenie włączyło \"Lokalizację offline\"</string>
     <string name="verify_scan_Second_title">Wprowadź %d-znakowy klucz dostępu</string>

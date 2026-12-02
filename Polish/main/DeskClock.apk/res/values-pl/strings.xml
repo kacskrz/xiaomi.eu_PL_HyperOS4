@@ -8,7 +8,6 @@
     <string name="all_alarm_close">Budziki są wyłączone</string>
     <string name="bedtime_setting_no_disturbance">Włączyć tryb Nie przeszkadzać podczas snu?</string>
     <string name="clock_tab_name">Zegar</string>
-    <string name="fmt_calendar_date_picker_header_date">d.MM.yyyy</string>
     <string name="miuix_appcompat_accessibility_start_edit_action_mode">Wejdź w tryb edycji</string>
     <string name="miuix_item_view_accessibility_unselected">Nie wybrano</string>
     <string name="miuix_navigator_category_group_collapsed">Zamknięto</string>

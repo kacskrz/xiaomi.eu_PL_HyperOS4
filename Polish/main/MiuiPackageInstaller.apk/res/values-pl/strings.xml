@@ -469,6 +469,7 @@
     <string name="send">Wyślij</string>
     <string name="server_error_msg">"Nie udało się połączyć z siecią w celu wykonania skanowania bezpieczeństwa"</string>
     <string name="start_install">Instaluj</string>
+    <string name="store_guide_popup_jump_fail">Nie można otworzyć sklepu z aplikacjami</string>
     <string name="string_cloned_app_label">Klon aplikacji %1$s</string>
     <string name="sure_install">Zainstalować tę aplikację?</string>
     <string name="sure_ok">OK</string>

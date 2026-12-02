@@ -121,6 +121,7 @@
     <string name="ai_wallpaper_inside_invitation">Betatesty dynamicznych tapet SI</string>
     <string name="ai_wallpaper_inside_invitation_description">Funkcja używa możliwości dużych modeli do generowania dynamicznych tapet ze statycznych obrazów. Dotknij opcji \"Zgadzam się\", aby ją wypróbować!</string>
     <string name="ai_wallpaper_local_title">Moje tapety</string>
+    <string name="ai_wallpaper_preview_load_failed_toast">Nie udało się załadować. Spróbuj ponownie.</string>
     <string name="ai_wallpaper_save_to_gallery">Zapisano pomyślnie</string>
     <string name="ai_wallpaper_select_picture">Wybierz</string>
     <string name="ai_wallpaper_selection_prompt_message">Dla lepszego efektu wybierz zdjęcia z poniższych kategorii i upewnij się, że główny obiekt zdjęcia jest ostry i niezasłonięty innymi rzeczami.</string>
@@ -353,6 +354,7 @@ Dotknij ekranu i wybierz opcję Zgadzam się, aby korzystać z niego normalnie."
     <string name="find_more_wallpapers">Więcej</string>
     <string name="first_page_recommend">Polecane</string>
     <string name="first_total_talkback">Tapeta %1$d, razem tapet: %2$d</string>
+    <string name="fmt_calendar_date_picker_header_date">d.MM.yyyy</string>
     <string name="fmt_date_long_year_month_day">d MMMM yyyy</string>
     <string name="fmt_date_short_year_month_day">d MMM yyyy</string>
     <string name="fold_close_failed">"Nie udało się wyłączyć"</string>
@@ -476,6 +478,8 @@ Ten plik nie ma dźwięku. Inne osoby będą słyszeć ich domyślny dzwonek w t
     <string name="incall_show_title">Animowana tapeta</string>
     <string name="install_clock">"Na urządzeniu nie znajduje się aplikacja Zegar. Pobrać ją?"</string>
     <string name="install_failed">"Nie udało się zainstalować"</string>
+    <string name="install_fashion_gallery_content">Tapety Blokady nie są zainstalowane. Zrobić to teraz?</string>
+    <string name="install_fashion_gallery_title">Zainstaluj Tapety Blokady</string>
     <string name="install_gallery_content">"Nie zainstalowano jeszcze Galerii. Pobrać ją?"</string>
     <string name="install_gallery_title">Zainstaluj Galerię</string>
     <string name="item_resource_audio_optional_color_ring">Dzwonek</string>
@@ -941,7 +945,21 @@ Możesz nadać to uprawnienie w Ustawieniach > Prywatność."</string>
     <string name="pull_down_view_title">"Co nowego"</string>
     <string name="purchased">Zamówienia</string>
     <string name="read_and_agree_account_privacy"><Data>"Potwierdzam, że zapoznano się i zaakceptowano warunki &lt;font color=\"#37A5FF\">&lt;a href=\"%3$s\">Umowy użytkownika&lt;/a>&lt;/font> oraz &lt;font color=\"#37A5FF\">&lt;a href=\"%4$s\">Polityki prywatności&lt;/a>&lt;/font> Konta Xiaomi."</Data></string>
+    <string name="rear_ai_app_add">Dodaj</string>
+    <string name="rear_ai_app_detail_deleted">Karta aplikacji została usunięta</string>
+    <string name="rear_ai_app_empty_content">Nie ma tu jeszcze aplikacji</string>
     <string name="rear_ai_app_pic_limit_alert">Obraz jest za duży. Spróbuj ponownie.</string>
+    <string name="rear_ai_app_share_alert_content">Zazwyczaj przegląd zajmuje %1$d–%2$d dni. Po zatwierdzeniu element zostanie opublikowany w sekcji Udostępnione przez użytkowników.</string>
+    <string name="rear_ai_app_share_dialog_negative_content">\"%1$s\" zostanie usunięty z sekcji Udostępnione przez użytkowników. Anulować udostępnianie?</string>
+    <string name="rear_ai_app_share_dialog_postive_content">Po przeglądzie ta karta aplikacji zostanie przesłana do sekcji \"Udostępnione przez użytkowników\". Po jej udostępnieniu nie będzie można jej edytować. Udostępnić?</string>
+    <string name="rear_ai_app_share_empty">Użytkownicy jeszcze niczego nie udostępnili</string>
+    <string name="rear_ai_app_share_loading">Udostępnianie…</string>
+    <string name="rear_ai_app_share_negative">Anuluj udostępnianie</string>
+    <string name="rear_ai_app_share_postive">Udostępnij aplikację</string>
+    <string name="rear_ai_app_share_push_content">Pomyślnie udostępniono \"%1$s\"</string>
+    <string name="rear_ai_app_share_status_cancel">Anulowano udostępnianie</string>
+    <string name="rear_ai_app_share_status_success">Udostępniono</string>
+    <string name="rear_ai_app_share_title">Udostępnione przez użytkowników</string>
     <string name="rear_ai_companion_ai_watermark">Wygenerowane z pomocą SI</string>
     <string name="rear_ai_companion_analyzing_image">Analizowanie obrazu…</string>
     <string name="rear_ai_companion_build_limit_title">Nie można nic wygenerować</string>
@@ -1044,6 +1062,7 @@ Pozostało %d min."</string>
     <string name="rear_screen_ai_app_save_draft_yes">Wyjdź</string>
     <string name="rear_screen_ai_app_second_space_blocked">Niedostępne w Drugiej przestrzeni</string>
     <string name="rear_screen_ai_app_unsupport_title">Nie można wygenerować tej aplikacji</string>
+    <string name="rear_screen_ai_app_user_shared_load_failed">Nie udało się załadować udostępnionych aplikacji</string>
     <string name="rear_screen_apply_fail">Nie udało się zastosować</string>
     <string name="rear_screen_apply_success">Pomyślnie zastosowano</string>
     <string name="rear_screen_companion_add_fail_retry">Nie udało się dodać. Spróbuj ponownie.</string>
@@ -1234,6 +1253,8 @@ Dostępne są zupełnie nowe style."</string>
     <string name="ringtone_confirm_dialog_message">"Długość tego dzwonka jest dość długa. Użyć go mimo to?"</string>
     <string name="ringtone_confirm_dialog_title">Uwaga</string>
     <string name="ringtone_data_empty">Nie znaleziono wyników</string>
+    <string name="ringtone_management_change">Zmień</string>
+    <string name="ringtone_management_my_color_ring">Wyświetl moje czasoumilacze</string>
     <string name="ringtone_set_success">Pomyślnie ustawiono</string>
     <string name="save_to_photo_successfully_toast">Zapisano obraz w Galerii</string>
     <string name="scrollable_wallpaper_close">Wyłączono przewijanie</string>

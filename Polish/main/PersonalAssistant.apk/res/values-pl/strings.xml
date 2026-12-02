@@ -384,6 +384,8 @@ aby wyświetlać widżety."</string>
     <string name="pa_picker_search_popular_title">Popularne</string>
     <string name="pa_picker_search_recommendation_title">Zalecane</string>
     <string name="pa_picker_search_result_empty">"Nie znaleziono rezultatów"</string>
+    <string name="pa_picker_search_result_empty_summary">Spróbuj wyszukać coś innego</string>
+    <string name="pa_picker_search_result_empty_title">Nie znaleziono rezultatów</string>
     <string name="pa_picker_search_result_type_application">Aplikacje</string>
     <string name="pa_picker_search_result_type_recommend">Zalecane</string>
     <string name="pa_picker_search_result_type_suit">Zestawy widżetów</string>

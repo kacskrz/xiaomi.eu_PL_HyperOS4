@@ -285,7 +285,6 @@ Naciśnij przycisk \”Pływające okna\” w menu ostatnio otwartych aplikacji,
     <string name="gesture_lockcreen_sleep_title">Dwukrotnie dotknij Ekranu blokady, aby uśpić</string>
     <string name="gesture_lockcreen_wakeup_mode_doubletap">Po dwukrotnym dotknięciu</string>
     <string name="gesture_lockcreen_wakeup_mode_singletap">Po dotknięciu</string>
-    <string name="gesture_wakeup_summary">Funkcja działa tylko, gdy ustawione są wbudowane motywy</string>
     <string name="google_assistant_guide_tip">*Aby otworzyć menu wyłączania urządzenia, przytrzymaj przycisk Zasilania przez %s sekund.</string>
     <string name="gps_classic_mode_summary">Wspiera różne rodzaje satelit (w tym GPS, BeiDou, Galileo czy GLONASS) w celu dostarczania usług pozycjonowania poprzez Internet i sieć komórkową</string>
     <string name="gps_classic_mode_title">Pozycjonowanie Xiaomi</string>
@@ -395,8 +394,8 @@ Jeśli zgubisz urządzenie, to dodatkowe sprawdzenie wciąż może zapobiec zmia
     <string name="long_press_power_key">Długo przycisk Zasilania</string>
     <string name="long_press_volume_down">Długo Zmniejsz głośność</string>
     <string name="low_dc_light_title">Redukcja migotania w słabym świetle</string>
-    <string name="lyra_account_ap_summary_v2">Tablety i komputery w pobliżu zalogowane na to samo konto mogą bezpośrednio korzystać z sieci Twojego telefonu</string>
-    <string name="lyra_auto_connect_summary_v2">Tablety i komputery w pobliżu zalogowane na to samo konto będą automatycznie korzystać z sieci Twojego telefonu, gdy nie mają dostępnego Internetu</string>
+    <string name="lyra_account_ap_summary_v2">Telefony, tablety i komputery w pobliżu zalogowane na to samo konto mogą bezpośrednio korzystać z sieci tego urządzenia</string>
+    <string name="lyra_auto_connect_summary_v2">Telefony, tablety i komputery w pobliżu zalogowane na to samo konto będą automatycznie korzystać z sieci tego urządzenia, gdy nie mają dostępnego Internetu</string>
     <string name="main_netcheck_summary">Sprawdź stan połączenia sieciowego</string>
     <string name="manage_password_summary">Automatycznie uzupełniaj zapisane konta i hasła</string>
     <string name="master_clear_title">Ustawienia fabryczne</string>

@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="account_market_name">%2$s (%1$s)</string>
+    <string name="connect_fail_local_hotspot">To urządzenie ma już włączony hotspot. Połącz %s z hotspotem tego urządzenia albo wyłącz hotspot i spróbuj ponownie.</string>
+    <string name="connect_fail_peer_hotspot">%s ma włączony hotspot. Połącz to urządzenie z tym hotspotem lub wyłącz ten hotspot i spróbuj ponownie.</string>
     <string name="connecting_remote_content">Upewnij się, że urządzenia są zalogowane na to samo konto Xiaomi i są połączone z siecią</string>
     <string name="connecting_remote_failed">Nie udało się połączyć z komputerem</string>
     <string name="connecting_remote_permission">Włącz Zdalną kontrolę w ustawieniach Łączności Xiaomi</string>
@@ -34,6 +36,8 @@
     <string name="mac_key_cmd">Przytrzymaj, aby przypisać klawisz Command. Dotknij dwa razy, aby zablokować ten klawisz.</string>
     <string name="mac_key_ctrl">Przytrzymaj, aby przypisać klawisz Control. Dotknij dwa razy, aby zablokować ten klawisz.</string>
     <string name="mac_key_shift">Przytrzymaj, aby przypisać klawisz Shift. Dotknij dwa razy, aby zablokować ten klawisz.</string>
+    <string name="mirror_busy_local_hotspot">Urządzenie jest zajęte. Wyłącz ten hotspot i spróbuj ponownie.</string>
+    <string name="mirror_busy_peer_hotspot">Urządzenie jest zajęte. Wyłącz hotspot na drugim urządzeniu i spróbuj ponownie.</string>
     <string name="mirror_to_settings_remote_pad_content">Możesz włączyć Ekran główny+ w Ustawieniach > Interakcja urządzeń Xiaomi.</string>
     <string name="mirror_to_settings_remote_pc_content">Możesz włączyć Ekran główny+ w Ustawieniach > Interakcja urządzeń Xiaomi.</string>
     <string name="miui15_app_name">Usługi łączności między urządzeniami</string>
@@ -91,7 +95,7 @@
     <string name="remote_pc_shortcut_cmd_space">⌘ + Spacja</string>
     <string name="remote_pc_shortcut_title">Skróty</string>
     <string name="remote_pc_swipe_again_to_exit">Przesuń ponownie, aby wyjść z trybu zdalnej kontroli</string>
-    <string name="remote_pc_title">Łączność Xiaomi</string>
+    <string name="remote_pc_title">Łączność</string>
     <string name="scanner_uninstalled_text">"Wygląda na to, że na tym urządzeniu nie jest zainstalowana aplikacja Skaner. Zainstaluj ją najpierw."</string>
     <string name="scanner_uninstalled_title">Zainstaluj Skaner</string>
     <string name="screen_permission_pad_tips_denied_os2_global">W Ustawieniach %s przejdź do Interakcji urządzeń Xiaomi > Interakcja urządzeń Xiaomi i uprawnienia i przyznaj uprawnienia ekranu, aby użyć tej funkcji.</string>

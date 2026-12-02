@@ -109,6 +109,7 @@
     <string name="error_not_acceptable">Synchronizacja została wyłączona.</string>
     <string name="error_title">Nie udało się zsynchronizować</string>
     <string name="error_unauthorized">Synchronizacja została wyłączona z powodu zbyt wielu prób logowań.</string>
+    <string name="fmt_calendar_date_picker_header_date">d.MM.yyyy</string>
     <string name="hide_password_talkback">Ukryj hasło</string>
     <string name="installed_app_custom_item">Dostosuj</string>
     <string name="installed_app_list_dialog_loading">Ładowanie aplikacji…</string>

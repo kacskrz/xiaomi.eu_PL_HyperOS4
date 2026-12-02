@@ -21,8 +21,6 @@
     <string name="description_image_button_sim1_named_dial">Połącz, używając karty SIM 1 %s</string>
     <string name="description_image_button_sim2_named_dial">Połącz, używając karty SIM 2 %s</string>
     <string name="dialerIconLabel">Połączenia</string>
-    <string name="fmt_date_long_year_month_day">d MMMM yyyy</string>
-    <string name="fmt_date_short_year_month_day">d MMM yyyy</string>
     <string name="gallery">Galerii</string>
     <string name="group_edit_field_hint_text">Grupa</string>
     <string name="hint_distance">Aby mieć pewność, że oba urządzenia pozostaną połączone, nie oddalaj ich od siebie w trakcie procesu importowania.</string>
